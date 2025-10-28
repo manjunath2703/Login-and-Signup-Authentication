@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Page</title>
+  <link rel="stylesheet" href="login1.css">
+
+  
+</head>
+
+<body>
+  <div class="card">
+    <div class="card-header">
+      <h2 class="card-title">Login to your account</h2>
+      <p class="card-description">Enter your email below to login to your account</p>
+      <div class="card-action">
+        <button class="btn-link" onclick="alert('Redirect to signup page')">Sign Up</button>
+      </div>
+    </div>
+
+    <div class="card-content">
+      <form id="login-form">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="m@example.com" required />
+          <span id="uError" class="error"></span>
+        </div>
+
+        <div class="form-group">
+          <div class="password-row">
+            <label for="password">Password</label>
+            <button type="button" class="btn-link" onclick="forgotPassword()">Forgot your password?</button>
+          </div>
+          <input id="password" type="password" placeholder="••••••••" required />
+          <span class="error" id="pError"></span>
+        </div>
+      </form>
+    </div>
+
+    <div class="card-footer">
+      <button class="btn btn-primary" type="submit" form="login-form">Login</button>
+      <button class="btn btn-outline" onclick="loginWithGoogle()">Login with Google</button>
+    </div>
+  </div>
+
+ <script src="login1.js"></script>
+</body>
+</html>

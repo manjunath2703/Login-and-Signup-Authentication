@@ -1,49 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Login Page</title>
-  <link rel="stylesheet" href="login1.css">
-
-  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="signup.css">
 </head>
-
 <body>
-  <div class="card">
-    <div class="card-header">
-      <h2 class="card-title">Login to your account</h2>
-      <p class="card-description">Enter your email below to login to your account</p>
-      <div class="card-action">
-        <button class="btn-link" onclick="alert('Redirect to signup page')">Sign Up</button>
-      </div>
+    <div>
+        <form action="" id="form">
+            <h1>Signup</h1>
+         
+            <div>
+                <label for="fn">First name</label>
+                <input type="text"  id="fn" placeholder=" Enter the First name" required>
+                <span class="error" id="fError"></span>
+            </div>
+            
+            <div>
+                <label for="ln">Last name</label>
+                <input type="text"  id="ln" placeholder=" Enter the Last name" required>
+                <span class="error" id="lError"></span>
+            </div>
+
+            <div>
+                <label for="em">Email ID</label>
+                <input type="text"  id="em" placeholder=" Enter the email" required>
+                <span class="error" id="mError"></span>
+            </div>
+            
+            <div>
+                <label for="pw">Password</label>
+                <input type="password" placeholder="Enter the password" required id="pw">
+                <span class="error" id="pError"></span>
+            </div>
+            <div>
+                <label for="cw"> Conform password</label>
+                <input type="password" id="cw" placeholder=" re-enter the password">
+                <span class="error" id="cError"></span>
+            </div>
+            <div>
+                <button id="submit">submit</button>
+                
+            </div>
+        </form>
     </div>
-
-    <div class="card-content">
-      <form id="login-form">
-        <div class="form-group">
-          <label for="email">Email</label>
-          <input id="email" type="email" placeholder="m@example.com" required />
-          <span id="uError" class="error"></span>
-        </div>
-
-        <div class="form-group">
-          <div class="password-row">
-            <label for="password">Password</label>
-            <button type="button" class="btn-link" onclick="forgotPassword()">Forgot your password?</button>
-          </div>
-          <input id="password" type="password" placeholder="••••••••" required />
-          <span class="error" id="pError"></span>
-        </div>
-      </form>
-    </div>
-
-    <div class="card-footer">
-      <button class="btn btn-primary" type="submit" form="login-form">Login</button>
-      <button class="btn btn-outline" onclick="loginWithGoogle()">Login with Google</button>
-    </div>
-  </div>
-
- <script src="login1.js"></script>
+    <script src="signup.js"></script>
 </body>
 </html>
